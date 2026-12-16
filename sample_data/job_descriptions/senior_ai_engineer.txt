@@ -1,0 +1,18 @@
+Senior AI & Backend Engineer
+Company: Northstar Applied Systems
+
+Role Overview
+We are looking for a Senior AI & Backend Engineer with 4+ years of experience designing NLP pipelines, LLM-backed APIs, and scalable Python services in production.
+
+Required Qualifications
+- Bachelor's or Master's degree in Computer Science, Data Science, or related engineering field.
+- 4+ years of professional software engineering experience.
+- Strong proficiency in Python, FastAPI, REST APIs, and SQLAlchemy.
+- Hands-on experience with PostgreSQL, Docker, and Git.
+- Applied Machine Learning and NLP experience using spaCy, NLTK, Scikit-learn, PyTorch, or Sentence Transformers.
+- Strong communication, problem solving, and cross-functional collaboration skills.
+
+Preferred Qualifications (Nice to Have)
+- Experience with Kubernetes, Terraform, and AWS.
+- Familiarity with Vector Databases (pgvector, FAISS), RAG, and LangChain.
+- CI/CD automation with GitHub Actions and automated Pytest suites.

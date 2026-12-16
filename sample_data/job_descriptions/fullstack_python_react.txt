@@ -1,0 +1,17 @@
+Full-Stack Python & React Engineer
+Company: MetricGrid Labs
+
+Role Overview
+Join our product engineering group to build analytics dashboards and high-throughput APIs. Minimum 2 years of production experience required.
+
+Required Qualifications
+- Bachelor's degree in Computer Science or equivalent practical experience.
+- 2+ years building web applications with Python, FastAPI or Django, and React.
+- Proficiency in JavaScript, TypeScript, Tailwind CSS, and HTML5/CSS3.
+- Experience designing PostgreSQL schemas and REST APIs.
+- Automated testing with Pytest and Jest, plus Git workflows.
+- Clear written communication and teamwork.
+
+Preferred Skills
+- Experience with Framer Motion, Vite, Redis, and Docker.
+- Exposure to AWS or CI/CD pipelines.
